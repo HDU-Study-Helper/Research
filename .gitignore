@@ -1,0 +1,26 @@
+# 第三方上游项目的克隆目录：各自有独立仓库与许可证，体积大，不入本库
+repos/
+
+# 依赖与缓存
+node_modules/
+npm-cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# 登录会话、二维码等凭据类产物（严禁入库）
+session-state.json
+live/cookies.json
+live/qr_session.json
+live/qr_status.json
+live/qr.png
+live/qr_gen.log
+live/raw/
+live/out/
+mooc/live/private/
+mooc/live/artifacts/
+unipus-ai/live/session-state.json
+
+# 系统杂项
+.DS_Store
+*.log

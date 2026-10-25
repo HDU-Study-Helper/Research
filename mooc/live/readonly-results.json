@@ -1,0 +1,104 @@
+{
+  "testedAt": "2026-10-24T17:05:52.963Z",
+  "login": "official QR confirmed; session saved locally",
+  "scope": "first page of MOOC and SPOC; at most two term DTO samples; no open-paper or learning requests",
+  "observations": [
+    {
+      "method": "learnerCourseRpcBean.getMyLearnedCoursePanelList",
+      "http": 200,
+      "code": 0,
+      "elapsedMs": 162,
+      "responseBytes": 5528,
+      "resultKeys": [
+        "result",
+        "pagination"
+      ],
+      "format": "json",
+      "message": "",
+      "resultType": "object",
+      "courseType": 1,
+      "rowCount": 3
+    },
+    {
+      "method": "learnerCourseRpcBean.getMyLearnedCoursePanelList",
+      "http": 200,
+      "code": 0,
+      "elapsedMs": 72,
+      "responseBytes": 5424,
+      "resultKeys": [
+        "result",
+        "pagination"
+      ],
+      "format": "json",
+      "message": "",
+      "resultType": "object",
+      "courseType": 2,
+      "rowCount": 3
+    },
+    {
+      "method": "courseBean.getLastLearnedMocTermDto",
+      "http": 200,
+      "code": 0,
+      "elapsedMs": 170,
+      "responseBytes": 17727,
+      "resultKeys": [
+        "lastLearnUnitId",
+        "mocTermDto"
+      ],
+      "format": "json",
+      "message": "",
+      "resultType": "object"
+    },
+    {
+      "method": "courseBean.getLastLearnedMocTermDto",
+      "http": 200,
+      "code": 0,
+      "elapsedMs": 134,
+      "responseBytes": 1906,
+      "resultKeys": [
+        "lastLearnUnitId",
+        "mocTermDto"
+      ],
+      "format": "json",
+      "message": "",
+      "resultType": "object"
+    }
+  ],
+  "samples": [
+    {
+      "sample": 1,
+      "courseType": 1,
+      "code": 0,
+      "counts": {
+        "chapters": 1,
+        "lessons": 6,
+        "units": 18,
+        "quizs": 1,
+        "homeworks": 0,
+        "exams": 0,
+        "deadlineFields": 2
+      },
+      "contentTypes": {
+        "1": 13,
+        "2": 1,
+        "3": 6,
+        "6": 6
+      }
+    },
+    {
+      "sample": 2,
+      "courseType": 2,
+      "code": 0,
+      "counts": {
+        "chapters": 0,
+        "lessons": 0,
+        "units": 0,
+        "quizs": 0,
+        "homeworks": 0,
+        "exams": 0,
+        "deadlineFields": 1
+      },
+      "contentTypes": {}
+    }
+  ]
+}

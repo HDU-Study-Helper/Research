@@ -1,0 +1,99 @@
+{
+  "utc": "2026-10-24T16:56:13.897847+00:00",
+  "steps": [
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "sso.hdu.edu.cn",
+        "path": "/login",
+        "query_keys": [
+          "service"
+        ]
+      },
+      "status": 200,
+      "cookie_names": [
+        "SESSION"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": {
+        "scheme": "https",
+        "host": "sso.hdu.edu.cn",
+        "path": "/login",
+        "query_keys": [
+          "service"
+        ]
+      },
+      "status": 302,
+      "cookie_names": [
+        "SOURCEID_TGC",
+        "rg_objectid"
+      ],
+      "location": {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": [
+          "ticket"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": [
+          "ticket"
+        ]
+      },
+      "status": 302,
+      "cookie_names": [
+        "JSESSIONID",
+        "route"
+      ],
+      "location": {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login;jsessionid=[REDACTED]",
+        "query_keys": []
+      }
+    }
+  ],
+  "credential_posts": 1,
+  "official_sso_links": [
+    {
+      "scheme": "https",
+      "host": "sso.hdu.edu.cn",
+      "path": "/login",
+      "query_keys": [
+        "service"
+      ]
+    }
+  ],
+  "service": {
+    "scheme": "http",
+    "host": "newjw.hdu.edu.cn",
+    "path": "/sso/driot4login",
+    "query_keys": []
+  },
+  "crypto_indicators": {
+    "CryptoJS": false,
+    "ECB": false,
+    "Pkcs7": false,
+    "croypto": false,
+    "UsernamePassword": false
+  },
+  "crypto_basis": "two reviewed public implementations; current page dynamically loads loginNew.js; current algorithm not independently confirmed",
+  "callback_transport_upgraded_to_https": true,
+  "blocked_redirect": {
+    "scheme": "http",
+    "host": "newjw.hdu.edu.cn",
+    "path": "/sso/driot4login;jsessionid=[REDACTED]",
+    "query_keys": []
+  },
+  "result": "non_https_redirect_not_followed"
+}

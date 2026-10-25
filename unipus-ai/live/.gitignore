@@ -1,0 +1,5 @@
+node_modules/
+npm-cache/
+session-state.json
+authenticated-page.png
+*.log

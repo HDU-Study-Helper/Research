@@ -1,0 +1,758 @@
+{
+  "status": 200,
+  "elements": [
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/other_jquery/jquery.min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/jquery.utils.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/js/browse/browse-judge.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/bootstrap/js/bootstrap.min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/chosen/jquery.choosen.concat-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/chosen/lang/zh_CN-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/utils/jquery.utils.pinyin.min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/js/jquery.zftal.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/lang/jquery.zftal_zh_CN-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/jquery.utils.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/jquery.plugins.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/jquery.events.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/js/zftal/jquery.extends.contact-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/bootbox/bootbox.concat-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/bootbox/lang/zh_CN.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/bootbox/bootbox.concat-min.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/bootbox/lang/zh_CN.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/js/globalweb/comp/xtgl/device.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "form",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/xtgl/login_slogin.html",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "a",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/pwdmgr/retake/index.zf",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "a",
+      "href": {
+        "scheme": "javascript",
+        "host": null,
+        "path": "void(0);",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/crypto/rsa/jsbn.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/crypto/rsa/prng4.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/crypto/rsa/rng.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/crypto/rsa/rsa.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/zftal-ui-v5-1.0.2/assets/plugins/crypto/rsa/base64.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    },
+    {
+      "tag": "script",
+      "href": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "src": {
+        "scheme": "",
+        "host": null,
+        "path": "/jwglxt/js/globalweb/login/login.js",
+        "query_keys": [
+          "ver"
+        ]
+      },
+      "action": {
+        "scheme": "",
+        "host": null,
+        "path": "",
+        "query_keys": []
+      },
+      "onclick": null
+    }
+  ],
+  "sso_path_literals": []
+}

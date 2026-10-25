@@ -1,0 +1,35 @@
+{
+  "collected_at": "2026-10-24T17:14:35.433921+00:00",
+  "repositories": [
+    {
+      "local_dir": "UnipusAI",
+      "remote": "https://github.com/Zzj-klwgxdz/UnipusAI.git",
+      "revision": "937725ede225f63e7746f11c0ff6ac297e524909",
+      "commit": "2026-10-21T20:33:04+08:00 edited version info in main"
+    },
+    {
+      "local_dir": "UnipusHelperPro",
+      "remote": "https://github.com/Duster-Cule/UnipusHelperPro.git",
+      "revision": "590b4a58fe175240fe9a08fdd69948effcf4f193",
+      "commit": "2025-11-24T20:33:52+08:00 修改README"
+    },
+    {
+      "local_dir": "fuck_unipus_dart",
+      "remote": "https://github.com/wilinz/fuck_unipus_dart.git",
+      "revision": "1cc4ecb5ff880b9097e674c28c05f3448ce9d267",
+      "commit": "2026-01-08T02:40:15+08:00 Update README.md"
+    },
+    {
+      "local_dir": "unipus-agent",
+      "remote": "https://github.com/Han-maker-wp/unipus-agent.git",
+      "revision": "5fe3602f34a736ec887e9c41219fb31cbac4a563",
+      "commit": "2026-10-13T14:03:52+08:00 chore: 发布完成，移除待推送清单"
+    },
+    {
+      "local_dir": "unipus-mcp",
+      "remote": "https://github.com/K4F7/unipus-mcp.git",
+      "revision": "4fdb2657a0cd2902af14a82bd4c067f73e892270",
+      "commit": "2026-10-22T04:18:58+08:00 口语：冻结后 submit 超时按网络处理 + 同卷重试复用已配音答案（#119） (#120)"
+    }
+  ]
+}

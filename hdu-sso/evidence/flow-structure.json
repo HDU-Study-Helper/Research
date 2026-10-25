@@ -1,0 +1,69 @@
+[
+  {
+    "name": "sso",
+    "utc": "2026-10-24T16:47:57.604990+00:00",
+    "status": 200,
+    "cookie_names": [
+      "SESSION"
+    ],
+    "location": null,
+    "forms": [
+      {
+        "method": "post",
+        "action": {
+          "scheme": "",
+          "host": null,
+          "path": "",
+          "query_keys": []
+        }
+      }
+    ],
+    "scripts": [
+      {
+        "scheme": "",
+        "host": null,
+        "path": "/js/viewport.js",
+        "query_keys": []
+      }
+    ],
+    "auth_links": [
+      {
+        "scheme": "",
+        "host": null,
+        "path": "clientredirect",
+        "query_keys": [
+          "client_name"
+        ]
+      }
+    ],
+    "markers": [
+      {
+        "tag": "p",
+        "id": "login-croypto"
+      },
+      {
+        "tag": "p",
+        "id": "login-page-flowkey"
+      }
+    ]
+  },
+  {
+    "name": "jw",
+    "utc": "2026-10-24T16:47:57.628744+00:00",
+    "status": 302,
+    "cookie_names": [
+      "JSESSIONID",
+      "route"
+    ],
+    "location": {
+      "scheme": "",
+      "host": null,
+      "path": "/jwglxt/xtgl/login_slogin.html",
+      "query_keys": []
+    },
+    "forms": [],
+    "scripts": [],
+    "auth_links": [],
+    "markers": []
+  }
+]

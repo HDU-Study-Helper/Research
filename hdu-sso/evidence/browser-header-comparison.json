@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-24T16:46:13.639912+00:00",
+  "url": "https://sso.hdu.edu.cn/login",
+  "method": "GET",
+  "variant": "fixed browser User-Agent and normal HTML Accept headers",
+  "redirects_enabled": false,
+  "credentials_submitted": false,
+  "status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 23124,
+  "cookie_names": [
+    "SESSION"
+  ],
+  "has_location": false,
+  "body_indicators": {
+    "HTTP Proxy": false,
+    "Forbidden": false,
+    "login-page-flowkey": true,
+    "login-croypto": true
+  }
+}

@@ -1,0 +1,20 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs/promises';
+const cache='/home/skysight/.cache/ms-playwright';
+const dirs=await fs.readdir(cache);
+const version=dirs.find(x=>x.startsWith('chromium_headless_shell-'));
+const executablePath=`${cache}/${version}/chrome-headless-shell-linux64/chrome-headless-shell`;
+const browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox']});
+const page=await browser.newPage({viewport:{width:1360,height:1000}});
+await fs.mkdir('artifacts',{recursive:true});
+await page.goto('https://www.icourse163.org/',{waitUntil:'domcontentloaded',timeout:60000});
+await page.waitForTimeout(4000);
+const login=page.getByText('登录 | 注册',{exact:true});
+console.log('login elements',await login.count());
+for(let i=0;i<await login.count();i++) if(await login.nth(i).isVisible()){await login.nth(i).click();break;}
+await page.waitForTimeout(4000);
+await page.getByText('手机扫码，安全登录',{exact:false}).click();
+await page.waitForTimeout(2500);
+console.log((await page.locator('body').innerText()).slice(-1800));
+await page.screenshot({path:'artifacts/login-inspect.png'});
+await browser.close();

@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "indicators": {
+    "CryptoJS": false,
+    "ECB": false,
+    "Pkcs7": false,
+    "croypto": false,
+    "UsernamePassword": false
+  },
+  "script_paths": [
+    "/js/viewport.js"
+  ],
+  "static_crypto_lines": []
+}

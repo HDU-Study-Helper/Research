@@ -1,0 +1,107 @@
+[
+  {
+    "url": {
+      "scheme": "https",
+      "host": "newjw.hdu.edu.cn",
+      "path": "/sso/driot4login",
+      "query_keys": []
+    },
+    "status": 302,
+    "cookie_names": [
+      "route"
+    ],
+    "forms": [],
+    "markers": [],
+    "scripts": [],
+    "location": {
+      "scheme": "https",
+      "host": "cas.hdu.edu.cn",
+      "path": "/cas/login",
+      "query_keys": [
+        "service"
+      ]
+    },
+    "service_identifiers": [
+      {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": []
+      }
+    ]
+  },
+  {
+    "url": {
+      "scheme": "https",
+      "host": "cas.hdu.edu.cn",
+      "path": "/cas/login",
+      "query_keys": [
+        "service"
+      ]
+    },
+    "status": 302,
+    "cookie_names": [],
+    "forms": [],
+    "markers": [],
+    "scripts": [],
+    "location": {
+      "scheme": "https",
+      "host": "sso.hdu.edu.cn",
+      "path": "/login",
+      "query_keys": [
+        "service"
+      ]
+    },
+    "service_identifiers": [
+      {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": []
+      }
+    ]
+  },
+  {
+    "url": {
+      "scheme": "https",
+      "host": "sso.hdu.edu.cn",
+      "path": "/login",
+      "query_keys": [
+        "service"
+      ]
+    },
+    "status": 200,
+    "cookie_names": [
+      "SESSION"
+    ],
+    "forms": [
+      {
+        "method": "post",
+        "action": {
+          "scheme": "",
+          "host": null,
+          "path": "",
+          "query_keys": []
+        }
+      }
+    ],
+    "markers": [
+      {
+        "tag": "p",
+        "id": "login-croypto"
+      },
+      {
+        "tag": "p",
+        "id": "login-page-flowkey"
+      }
+    ],
+    "scripts": [
+      {
+        "scheme": "",
+        "host": null,
+        "path": "/js/viewport.js",
+        "query_keys": []
+      }
+    ]
+  }
+]

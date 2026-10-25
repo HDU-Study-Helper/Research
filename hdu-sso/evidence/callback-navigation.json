@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-24T16:49:08.237777+00:00",
+  "steps": [
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": []
+      },
+      "status": 302,
+      "cookie_names": [
+        "route"
+      ],
+      "location": {
+        "scheme": "https",
+        "host": "cas.hdu.edu.cn",
+        "path": "/cas/login",
+        "query_keys": [
+          "service"
+        ]
+      }
+    }
+  ],
+  "credential_posts": 0,
+  "result": "unexpected_redirect_origin"
+}

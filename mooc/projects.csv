@@ -1,0 +1,10 @@
+repository,url,platform,local_path,commit,category,courses,homework_quiz,exams,platform_notices,license,online_verified,key_limit
+furina061006/MOOC_reminder,https://github.com/furina061006/MOOC_reminder,icourse163.org,research/mooc/repos/furina061006__MOOC_reminder,b64b85f7dc135f65cca352e49eb52f070818db3d,优先研究,页面发现及学期DTO,标题截止分数互评阶段,任务元数据且完成情况可能需人工确认,未发现,MIT,false,浏览器扩展且非题干和公告采集器
+xxszyh/keqi,https://github.com/xxszyh/keqi,icourse163.org及chaoxing.com,research/repos/keqi,18aef738c878549b45efe57bd3419bd043b96280,优先研究,MOOC及SPOC已选课分页,名称截止状态互评,任务元数据,未发现,MIT,false,完整应用且部分协议参考MOOC_reminder
+K4F7/icourse163-mcp,https://github.com/K4F7/icourse163-mcp,icourse163.org,research/mooc/repos/icourse163-mcp,dcff5e4114da6b43f759a5bf80001f00fd9c75b0,仅接口线索,已选课和目录,开放待办及开卷读题线索,待办及尝试复用quiz读题,未发现,UNLICENSED,false,原服务包含进度草稿和提交写操作且开卷副作用未知
+Embers-of-the-Fire/icourse163-export,https://github.com/Embers-of-the-Fire/icourse163-export,icourse163.org,research/mooc/repos/icourse163-export,c139c905e0db3c7ce083b55b10124d9369389b59,DOM导出参考,当前单元标题,页面已展示选择填空题及答案,无专门模块,未发现,README声明GPLv3但无独立许可正文,false,没有HTTP接口且不翻页
+Rhilip/cn-mooc-dl,https://github.com/Rhilip/cn-mooc-dl,icourse163.org等,research/mooc/repos/Rhilip__cn-mooc-dl,dfe89336c48dd818256508d706f89a54718454fc,历史课程资源参考,元数据目录资源链接,无专门解析,仅内容类型历史线索,未发现,MIT,false,2017年代码且先对所有类型单元请求LearnVo
+hello-youni/MOOC,https://github.com/hello-youni/MOOC,icourse163.org,research/mooc/repos/hello-youni__MOOC,1bc3776c6bdddd2df66bfa858fac1e413ec2fce5,历史交叉参考,目录视频PDF链接,无专门解析,无专门模块,未发现,Apache-2.0,false,2017年代码且会话硬编码和课程输入为空
+gweesin/MoocSpider,https://github.com/gweesin/MoocSpider,icourse163.org,research/mooc/repos/gweesin__MoocSpider,5a3c0fb4c51004f63df5b92389d7f5d3464d3a1d,排除只读实现,历史开课期次及目录,测验题目作答DTO,期末试卷历史DTO,未发现,未发现许可证,false,默认调用报名申请作答和提交答案且执行远端JS
+shuaigechenli/Mooc_Downloader,https://gitee.com/shuaigechenli/Mooc_Downloader,多平台包括icourse163.org,,,仅README线索,课程视频课件字幕自述,未核实,未核实,未核实,未核实,false,镜像README自述长期未更新并指向PyJun上游
+hduLib/hdu,https://github.com/hduLib/hdu,多平台,,,排除未完成项,中国大学MOOC在README为未完成项,未核实,未核实,未核实,未核实,false,不可把计划项当已实现

@@ -1,0 +1,329 @@
+{
+  "utc": "2026-10-24T16:56:55.906228+00:00",
+  "steps": [
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "sso.hdu.edu.cn",
+        "path": "/login",
+        "query_keys": [
+          "service"
+        ]
+      },
+      "status": 200,
+      "cookie_names": [
+        "SESSION"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": {
+        "scheme": "https",
+        "host": "sso.hdu.edu.cn",
+        "path": "/login",
+        "query_keys": [
+          "service"
+        ]
+      },
+      "status": 302,
+      "cookie_names": [
+        "SOURCEID_TGC",
+        "rg_objectid"
+      ],
+      "location": {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": [
+          "ticket"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login",
+        "query_keys": [
+          "ticket"
+        ]
+      },
+      "status": 302,
+      "cookie_names": [
+        "JSESSIONID",
+        "route"
+      ],
+      "location": {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login;jsessionid=[REDACTED]",
+        "query_keys": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/sso/driot4login;jsessionid=[REDACTED]",
+        "query_keys": []
+      },
+      "status": 302,
+      "cookie_names": [],
+      "location": {
+        "scheme": "http",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/ticketlogin",
+        "query_keys": [
+          "uid",
+          "timestamp",
+          "verify"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/ticketlogin",
+        "query_keys": [
+          "uid",
+          "timestamp",
+          "verify"
+        ]
+      },
+      "status": 302,
+      "cookie_names": [
+        "JSESSIONID"
+      ],
+      "location": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/xtgl/login_slogin.html",
+        "query_keys": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/xtgl/login_slogin.html",
+        "query_keys": []
+      },
+      "status": 302,
+      "cookie_names": [],
+      "location": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/xtgl/index_initMenu.html",
+        "query_keys": [
+          "jsdm",
+          "_t",
+          "echarts"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/xtgl/index_initMenu.html",
+        "query_keys": [
+          "jsdm",
+          "_t",
+          "echarts"
+        ]
+      },
+      "status": 200,
+      "cookie_names": [
+        "_path"
+      ]
+    },
+    {
+      "method": "GET",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/xtgl/index_initMenu.html",
+        "query_keys": [
+          "jsdm",
+          "echarts"
+        ]
+      },
+      "status": 200,
+      "cookie_names": [
+        "_path"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": {
+        "scheme": "https",
+        "host": "newjw.hdu.edu.cn",
+        "path": "/jwglxt/kbcx/xskbcx_cxXsKb.html",
+        "query_keys": [
+          "gnmkdm"
+        ]
+      },
+      "status": 200,
+      "cookie_names": []
+    }
+  ],
+  "credential_posts": 1,
+  "official_sso_links": [
+    {
+      "scheme": "https",
+      "host": "sso.hdu.edu.cn",
+      "path": "/login",
+      "query_keys": [
+        "service"
+      ]
+    }
+  ],
+  "service": {
+    "scheme": "http",
+    "host": "newjw.hdu.edu.cn",
+    "path": "/sso/driot4login",
+    "query_keys": []
+  },
+  "crypto_indicators": {
+    "CryptoJS": false,
+    "ECB": false,
+    "Pkcs7": false,
+    "croypto": false,
+    "UsernamePassword": false
+  },
+  "crypto_basis": "two reviewed public implementations; current page dynamically loads loginNew.js; current algorithm not independently confirmed",
+  "callback_transport_upgraded_to_https": true,
+  "menu_checks": {
+    "expected_host": true,
+    "menu_path": true,
+    "platform_title": true,
+    "login_page": false
+  },
+  "result": "timetable_read_success",
+  "timetable": {
+    "year": 2026,
+    "term": 1,
+    "xnm": "2026",
+    "xqm": "3",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "response_keys": [
+      "djdzList",
+      "jfckbkg",
+      "jxhjkcList",
+      "kbList",
+      "kblx",
+      "qsxqj",
+      "rqazcList",
+      "sfxkkg",
+      "sfxsd",
+      "sjfwkg",
+      "sjkList",
+      "sxgykbbz",
+      "xkkg",
+      "xnxqsfkz",
+      "xqbzxxszList",
+      "xqjmcMap",
+      "xsbjList",
+      "xskbsfxstkzt",
+      "xsxx",
+      "zckbsfxssj"
+    ],
+    "kbList_is_list": true,
+    "course_entries": 17,
+    "course_field_names": [
+      "bklxdjmc",
+      "cd_id",
+      "cdbh",
+      "cdlbmc",
+      "cdmc",
+      "cxbj",
+      "date",
+      "dateDigit",
+      "dateDigitSeparator",
+      "day",
+      "jc",
+      "jcor",
+      "jcs",
+      "jgh",
+      "jgh_id",
+      "jgpxzd",
+      "jxb_id",
+      "jxbmc",
+      "jxbsftkbj",
+      "jxbzc",
+      "kcbj",
+      "kch",
+      "kch_id",
+      "kclb",
+      "kclbmc",
+      "kcmc",
+      "kcxszc",
+      "kcxz",
+      "kczxs",
+      "khfsmc",
+      "kklxdm",
+      "kkzt",
+      "ksfsmc",
+      "lh",
+      "listnav",
+      "localeKey",
+      "month",
+      "njxh",
+      "oldjc",
+      "oldzc",
+      "pageTotal",
+      "pageable",
+      "pkbj",
+      "px",
+      "queryModel",
+      "rangeable",
+      "rk",
+      "rsdzjs",
+      "sfjf",
+      "sfkckkb",
+      "skfsmc",
+      "sxbj",
+      "totalResult",
+      "userModel",
+      "xf",
+      "xkrs",
+      "xm",
+      "xnm",
+      "xqdm",
+      "xqh1",
+      "xqh_id",
+      "xqj",
+      "xqjmc",
+      "xqm",
+      "xqmc",
+      "xsdm",
+      "year",
+      "zcd",
+      "zcmc",
+      "zfjmc",
+      "zhxs",
+      "zxs",
+      "zyfxmc",
+      "zyhxkcbj",
+      "zzmm",
+      "zzrl"
+    ],
+    "expected_fields_present": {
+      "kcmc": true,
+      "xqj": true,
+      "jc": true,
+      "zcd": true,
+      "cdmc": true,
+      "xm": true
+    },
+    "practice_entries": 3
+  }
+}

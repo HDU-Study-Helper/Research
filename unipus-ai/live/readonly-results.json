@@ -1,0 +1,97 @@
+{
+  "tested_at": "2026-10-24T17:24:16.057Z",
+  "authenticated_state_present": true,
+  "authorization_header_available": true,
+  "results": [
+    {
+      "path": "/api/cmgt/course/getCourseListByStudent",
+      "http_status": 200,
+      "business_code": 1,
+      "success": true,
+      "course_count": 1,
+      "resource_count": 1,
+      "response_keys": [
+        "code",
+        "msg",
+        "value",
+        "success"
+      ],
+      "value_keys": [
+        "courseList"
+      ]
+    },
+    {
+      "path": "/api/cmgt/course/getHomeCourseListByStudent",
+      "http_status": 200,
+      "business_code": 1,
+      "success": true,
+      "course_count": 1,
+      "resource_count": 1,
+      "response_keys": [
+        "code",
+        "msg",
+        "value",
+        "success"
+      ],
+      "value_keys": [
+        "courseList"
+      ]
+    },
+    {
+      "path": "/api/cmgt/course/my/bookshelf",
+      "http_status": 200,
+      "business_code": 1,
+      "success": true,
+      "groups": {
+        "CLASS_COURSE": 1,
+        "PERSONAL": 1,
+        "EXPIRED": 0
+      },
+      "response_keys": [
+        "code",
+        "msg",
+        "value",
+        "success"
+      ],
+      "value_keys": [
+        "groups"
+      ]
+    },
+    {
+      "path": "/course/api/course/{instanceId}/default",
+      "http_status": 200,
+      "business_code": 0,
+      "response_keys": [
+        "code",
+        "course",
+        "version",
+        "publish_version",
+        "k",
+        "config"
+      ],
+      "parsed_course_tree": true,
+      "node_count": 959,
+      "roles": {
+        "unit": 8,
+        "node": 317,
+        "group": 626,
+        "link": 8
+      }
+    },
+    {
+      "path": "/api/tla/courseStudyStrategy/detail",
+      "http_status": 200,
+      "business_code": 1,
+      "success": true,
+      "unit_count": 8,
+      "required_task_count": 12,
+      "units_with_start_time": 0,
+      "units_with_end_time": 0,
+      "value_keys": [
+        "courseUnitStrategyList",
+        "courseInfo",
+        "courseStudyStrategy"
+      ]
+    }
+  ]
+}
