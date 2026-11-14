@@ -1,5 +1,13 @@
 # 教学平台信息获取接口研究目录
 
+## 钉钉 Workspace CLI（新增，2026-10-20）
+
+目标不是教学平台，而是钉钉官方开源 Go CLI（`dws`）的源码分析与「集成进自定义应用、脱离官方二进制」可行性评估，单独成册。
+
+- [研究目录](dingtalk-cli/README.md)、[主报告](dingtalk-cli/dingtalk-cli-integration-feasibility.md)。
+- 结论：技术可行（无二进制验签、协议公开、官方预留 overlay 钩子），但依赖转移到服务端——组织 CLI 准入（`/cli/cliAuthEnabled`）、MCP 网关是否接受自有应用 token、以及 `runtimepayload`/SafeChat/AEM 三个非 Apache-2.0 组件。
+- 已实测：自编译 53s / 50MB、启动 0.35s、冷 Schema 9.8s（缓存 21MB）、32 产品 1501 工具；未做登录态实测，自有应用 token 的网关接受度仍需约 1 小时 PoC 验证。
+
 ## 杭电 SSO 与正方教务（新增）
 
 - [研究目录](hdu-sso/README.md)、[账密登录与 CAS 教务接入报告](hdu-sso/REPORT.md)。

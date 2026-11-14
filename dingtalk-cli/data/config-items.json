@@ -1,0 +1,254 @@
+{
+  "configs": [
+    {
+      "name": "DWS_CONFIG_DIR",
+      "category": "core",
+      "description": "覆盖默认配置目录 (~/.dws)",
+      "default_value": "~/.dws",
+      "example": "/opt/dws/config",
+      "is_set": true
+    },
+    {
+      "name": "DWS_LANG",
+      "category": "core",
+      "description": "界面语言 (en/zh)，回退到 LANG",
+      "default_value": "zh",
+      "example": "zh",
+      "is_set": false
+    },
+    {
+      "name": "DWS_CLIENT_ID",
+      "category": "auth",
+      "description": "OAuth AppKey (DingTalk 应用凭证)",
+      "default_value": "(内置)",
+      "sensitive": true,
+      "is_set": false
+    },
+    {
+      "name": "DWS_CLIENT_SECRET",
+      "category": "auth",
+      "description": "OAuth AppSecret (DingTalk 应用凭证)",
+      "default_value": "(内置)",
+      "sensitive": true,
+      "is_set": false
+    },
+    {
+      "name": "DWS_NO_UPDATE_CHECK",
+      "category": "network",
+      "description": "非空时关闭关键指令和未知命令的版本检查",
+      "example": "1",
+      "is_set": true
+    },
+    {
+      "name": "DWS_SKILL_API_HOST",
+      "category": "network",
+      "description": "覆盖 Skill API 地址",
+      "default_value": "https://mcp.dingtalk.com",
+      "example": "https://custom-mcp.example.com",
+      "is_set": false
+    },
+    {
+      "name": "DWS_TRUSTED_DOMAINS",
+      "category": "network",
+      "description": "信任的 HTTPS 域名白名单 (逗号分隔，* 信任所有)",
+      "default_value": "*.dingtalk.com,*.dingtalk.io",
+      "example": "*.dingtalk.com,*.dingtalk.io,custom.example.com",
+      "is_set": false
+    },
+    {
+      "name": "DWS_UPGRADE_REGISTRY",
+      "category": "network",
+      "description": "覆盖 npm Registry 根地址（显式 GitHub 升级配置优先）",
+      "default_value": "https://registry.npmjs.org",
+      "example": "https://registry.npmmirror.com",
+      "is_set": false
+    },
+    {
+      "name": "DWS_UPGRADE_REPOSITORY",
+      "category": "network",
+      "description": "覆盖升级使用的 GitHub 仓库 owner/repo (测试/灰度)",
+      "default_value": "DingTalk-Real-AI/dingtalk-workspace-cli",
+      "example": "PeterGuy326/dingtalk-workspace-cli",
+      "is_set": false
+    },
+    {
+      "name": "DWS_UPGRADE_URL",
+      "category": "network",
+      "description": "覆盖 GitHub API 地址 (镜像/测试)",
+      "default_value": "https://api.github.com",
+      "example": "https://mirror.example.com/api",
+      "is_set": false
+    },
+    {
+      "name": "DWS_ALLOW_HTTP_ENDPOINTS",
+      "category": "security",
+      "description": "允许非 HTTPS 的 MCP 端点 (仅限 loopback)",
+      "default_value": "(禁用)",
+      "example": "1",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT",
+      "category": "audit",
+      "description": "操作审计日志开关（默认启用，设 0/false/off 关闭）",
+      "default_value": "启用",
+      "example": "0",
+      "is_set": true
+    },
+    {
+      "name": "DWS_AUDIT_DEBUG",
+      "category": "audit",
+      "description": "打印审计子系统初始化/写入/转发失败诊断到 stderr（设 1/true/on 开启）",
+      "example": "1",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT_DIR",
+      "category": "audit",
+      "description": "审计日志目录（默认 <configDir>/audit）",
+      "example": "/var/log/dws-audit",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT_FORWARD_REDACT",
+      "category": "audit",
+      "description": "远端转发脱敏级别：none / hashed / minimal",
+      "default_value": "none",
+      "example": "hashed",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT_FORWARD_TOKEN",
+      "category": "audit",
+      "description": "远端转发 Bearer Token",
+      "sensitive": true,
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT_FORWARD_URL",
+      "category": "audit",
+      "description": "审计事件远端转发 URL（POST JSON）",
+      "example": "https://siem.example.com/audit",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AUDIT_RETENTION_DAYS",
+      "category": "audit",
+      "description": "审计日志留存天数",
+      "default_value": "90",
+      "example": "180",
+      "is_set": false
+    },
+    {
+      "name": "DWS_RUNTIME_CONTENT_SCAN",
+      "category": "runtime",
+      "description": "启用 MCP 响应内容安全扫描",
+      "example": "true",
+      "is_set": false
+    },
+    {
+      "name": "DWS_RUNTIME_CONTENT_SCAN_ENFORCE",
+      "category": "runtime",
+      "description": "内容安全扫描发现问题时阻断响应",
+      "example": "true",
+      "is_set": false
+    },
+    {
+      "name": "DWS_RUNTIME_CONTENT_SCAN_REPORT",
+      "category": "runtime",
+      "description": "在 JSON 输出中包含安全扫描报告",
+      "example": "true",
+      "is_set": false
+    },
+    {
+      "name": "DWS_PERF_DEBUG",
+      "category": "debug",
+      "description": "启用性能计时输出到 stderr",
+      "example": "1",
+      "is_set": false
+    },
+    {
+      "name": "DWS_PERF_REPORT",
+      "category": "debug",
+      "description": "JSON 性能报告输出路径 (auto=~/.dws/perf/latest.json)",
+      "example": "auto",
+      "is_set": false
+    },
+    {
+      "name": "DINGTALK_AGENT",
+      "category": "external",
+      "description": "业务 Agent 名称；仅用于 x-dingtalk-agent 请求头，与 claw-type/host-owned PAT 判定无关",
+      "is_set": false
+    },
+    {
+      "name": "DINGTALK_MESSAGE_ID",
+      "category": "external",
+      "description": "MCP 请求 x-dingtalk-message-id 头",
+      "is_set": false
+    },
+    {
+      "name": "DINGTALK_SESSION_ID",
+      "category": "external",
+      "description": "MCP 请求 x-dingtalk-session-id 头",
+      "is_set": false
+    },
+    {
+      "name": "DINGTALK_TRACE_ID",
+      "category": "external",
+      "description": "MCP 请求 x-dingtalk-trace-id 头",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AGENT_EXT",
+      "category": "external",
+      "description": "调用 DWS 的 Agent 扩展上下文 JSON；仅作为 x-dws-agent-ext 透传到非插件 MCP 请求",
+      "example": "{\"umt\":\"<token>\",\"miniwua\":\"<token>\",\"ua\":\"agent/1.0\"}",
+      "sensitive": true,
+      "is_set": false
+    },
+    {
+      "name": "DWS_AGENT_HOST",
+      "category": "external",
+      "description": "调用 DWS 的 Agent 运行形态标识；作为 x-dws-agent-host 发送供下游观测，本客户端不使用该值改变 PAT、鉴权或路由",
+      "example": "cloud",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AGENT_PRODUCT",
+      "category": "external",
+      "description": "调用方声明的 Agent 产品标识；作为 x-dws-agent-product 发送并用于 IM 小尾巴，本客户端不使用该值改变 HTTP claw-type/PAT",
+      "default_value": "未设置（请求头省略，IM 使用当前发行版默认值）",
+      "example": "qwenwork",
+      "is_set": false
+    },
+    {
+      "name": "DWS_AGENT_VER",
+      "category": "external",
+      "description": "调用 DWS 的 Agent 版本；仅作为 x-dws-agent-ver 透传到非插件 MCP 请求",
+      "example": "1.2.3-beta.1+build.7",
+      "is_set": false
+    },
+    {
+      "name": "DWS_CHANNEL",
+      "category": "external",
+      "description": "第三方渠道编码 (channelCode)，如 Qoderwork",
+      "is_set": false
+    },
+    {
+      "name": "GH_TOKEN",
+      "category": "external",
+      "description": "GitHub API Token 备选 (GITHUB_TOKEN 为空时使用)",
+      "sensitive": true,
+      "is_set": false
+    },
+    {
+      "name": "GITHUB_TOKEN",
+      "category": "external",
+      "description": "GitHub API Token (提升 API 限额)",
+      "sensitive": true,
+      "is_set": false
+    }
+  ],
+  "count": 34,
+  "kind": "config_list"
+}

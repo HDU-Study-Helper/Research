@@ -1,0 +1,3 @@
+[submodule "dingtalk-workspace-cli"]
+	path = dingtalk-workspace-cli
+	url = https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli.git
